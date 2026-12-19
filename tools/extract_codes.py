@@ -1,0 +1,116 @@
+"""Extract auditable 24-bit Intex commands from the labeled serial capture."""
+import argparse
+import collections
+import csv
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BUTTONS = """POWER USB TV 1 2 3 4 5 6 7 8 9 SOURCE 0 YOUTUBE VOL_UP MUTE CH_UP VOL_DOWN INFO CH_DOWN APP HOME EYESAFE SETTINGS UP LEFT OK RIGHT BACK DOWN EXIT ZOOM_MINUS ZOOM_PLUS HISTORY SLEEP PRE_CH FAV LIST RED GREEN YELLOW BLUE MENU P_EFFECT S_EFFECT PREVIOUS PLAY PAUSE NEXT REWIND STOP FAST_FORWARD""".split()
+
+def parse_frames(text):
+    frames = []
+    for name, number, body in re.findall(
+        r"^BUTTON: (.*?) \| FRAME: (\d+)\n(.*?)(?=^--------------------------------|^BUTTON:|\Z)",
+        text, re.M | re.S,
+    ):
+        p = re.search(r"^Protocol=PulseDistance, Raw-Data=(0x[0-9A-Fa-f]+), (\d+) bits, LSB first(, Repeat)?, Gap=(\d+)us, Duration=(\d+)us", body, re.M)
+        if name not in BUTTONS or not p or int(p[2]) != 24:
+            raise ValueError(f"Unexpected frame {name}/{number}: {body[:150]}")
+        raw = re.search(r"rawIRTimings\[(\d+)\]:\n(.*?)\nDuration=", body, re.S)
+        if not raw:
+            raise ValueError(f"Missing raw timings: {name}/{number}")
+        signed = [int(sign + digits) for sign, digits in re.findall(r"([+-])\s*(\d+)", raw[2])]
+        if len(signed) != int(raw[1]):
+            raise ValueError(f"Timing count mismatch: {name}/{number}")
+        pulses = signed[1:]  # leading gap is not part of the command
+        if len(pulses) != 51 or any((v > 0) != (i % 2 == 0) for i, v in enumerate(pulses)):
+            raise ValueError(f"Unexpected pulse layout: {name}/{number}")
+        if not 3400 <= pulses[0] <= 4500 or not 3400 <= -pulses[1] <= 4500:
+            raise ValueError(f"Unexpected header: {name}/{number}")
+        if any(not 300 <= v <= 700 for v in pulses[2::2]):
+            raise ValueError(f"Invalid data mark: {name}/{number}")
+        spaces = [-x for x in pulses[3::2]]
+        if any(not (700 <= v <= 1300 or 1700 <= v <= 2300) for v in spaces):
+            raise ValueError(f"Invalid data space: {name}/{number}")
+        code = int(p[1], 16)
+        reconstructed = sum((v > 1500) << i for i, v in enumerate(spaces))
+        if reconstructed != code:
+            raise ValueError(f"Raw decode mismatch: {name}/{number}")
+        usage = re.search(r"IrSender\.sendPulseDistanceWidth\(([^\n]+?)\);", body)
+        timing = None
+        if usage:
+            args = [x.strip() for x in usage[1].split(",")]
+            assert int(args[7], 16) == code and args[8] == "24" and args[9] == "PROTOCOL_IS_LSB_FIRST"
+            timing = [int(x) for x in args[:7]]
+        frames.append(dict(button=name, frame=int(number), hex=f"0x{code:06X}",
+                           repeat=bool(p[3]), gap_us=int(p[4]), duration_us=int(p[5]),
+                           send_timing=timing, raw_us=[abs(x) for x in pulses]))
+    return frames
+
+def summarize(frames):
+    if set(BUTTONS) != {f["button"] for f in frames}:
+        raise ValueError("Log does not cover all expected button names")
+    owners = collections.defaultdict(set)
+    for f in frames:
+        owners[f["hex"]].add(f["button"])
+    rows = []
+    for name in BUTTONS:
+        group = [f for f in frames if f["button"] == name]
+        codes = sorted({f["hex"] for f in group})
+        shared = sorted(set().union(*(owners[c] - {name} for c in codes)))
+        issue = []
+        if len(codes) != 1:
+            issue.append("multiple captured values")
+        if shared:
+            issue.append("shares a value with " + ", ".join(shared))
+        primary = next((f for f in group if f["send_timing"]), None)
+        if not primary:
+            issue.append("missing sender timing")
+        rows.append(dict(button=name, candidates=codes, frames=len(group),
+                         independent_frames=sum(not f["repeat"] for f in group),
+                         status="RECAPTURE" if issue else "READY_TO_TEST",
+                         reason="; ".join(issue), timing=primary["send_timing"] if primary else None))
+    return rows, frames
+
+def extract(text):
+    return summarize(parse_frames(text))
+
+def generate(rows, frames, root=ROOT):
+    (root / "data").mkdir(exist_ok=True)
+    (root / "data/captures.json").write_text(json.dumps(frames, indent=2)+"\n")
+    with (root / "data/remote_codes.csv").open("w", newline="") as fp:
+        writer = csv.writer(fp)
+        writer.writerow(["button","candidate_hex","frames","independent_frames","status","reason",
+                         "carrier_khz_assumed","header_mark_us","header_space_us","one_mark_us","one_space_us","zero_mark_us","zero_space_us"])
+        for row in rows:
+            writer.writerow([row["button"], "|".join(row["candidates"]), row["frames"], row["independent_frames"],
+                             row["status"], row["reason"], *(row["timing"] or [""]*7)])
+    out = ["// Generated by tools/extract_codes.py. Do not edit by hand.",
+           "#pragma once", "#include <stdint.h>",
+           "struct RemoteCode { const char* name; uint32_t value; uint16_t headerMark, headerSpace, oneMark, oneSpace, zeroMark, zeroSpace; uint8_t carrier; bool enabled; };",
+           "static const RemoteCode REMOTE_CODES[] = {"]
+    for row in rows:
+        ready = row["status"] == "READY_TO_TEST"
+        t = row["timing"] or [38,3950,4000,500,2000,500,1000]
+        code = row["candidates"][0] if ready else "0x000000"
+        out.append(f'  {{"{row["button"]}", {code}UL, {", ".join(map(str,t[1:]))}, {t[0]}, {str(ready).lower()}}},')
+    out.append("};")
+    (root / "firmware/RemoteTransmitter/remote_codes.h").write_text("\n".join(out)+"\n")
+    print(f"{len(rows)} buttons, {len(frames)} frames, {sum(r['status']=='READY_TO_TEST' for r in rows)} ready to test")
+
+if __name__ == "__main__":
+    ap=argparse.ArgumentParser()
+    ap.add_argument("log", type=Path, nargs="?", default=ROOT/"data/capture_log.txt")
+    ap.add_argument("--recapture", type=Path, action="append", default=[],
+                    help="Replace named button captures with frames from a separate log (keep original evidence)")
+    args=ap.parse_args()
+    frames=parse_frames(args.log.read_text(encoding="utf-8-sig", errors="replace"))
+    for path in args.recapture:
+        updated=parse_frames(path.read_text(encoding="utf-8-sig", errors="replace"))
+        names={f["button"] for f in updated}
+        if not names:
+            raise ValueError(f"No captures found in {path}")
+        frames=[f for f in frames if f["button"] not in names]+updated
+    generate(*summarize(frames))

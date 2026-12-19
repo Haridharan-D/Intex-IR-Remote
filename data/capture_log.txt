@@ -1,0 +1,1643 @@
+INTEX REMOTE CAPTURE SYSTEM
+
+================================
+BUTTON 1 / 53: POWER
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: POWER | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xAB054F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xAB054F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2050 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 450,-1050 + 450,-1050 + 450,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 450
+Duration=56300us
+
+--------------------------------
+
+--------------------------------
+BUTTON: POWER | FRAME: 2
+Protocol=PulseDistance, Raw-Data=0xAB054F, 24 bits, LSB first, Repeat, Gap=9100us, Duration=56300us
+
+Space of 9100 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9100
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 450,-1050 + 450,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 450,-1050 + 450,-2050
+ + 450,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+
+--------------------------------
+BUTTON: POWER | FRAME: 3
+Protocol=PulseDistance, Raw-Data=0xAB054F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xAB054F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 450,-1050
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 450,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+
+--------------------------------
+BUTTON: POWER | FRAME: 4
+Protocol=PulseDistance, Raw-Data=0xAB054F, 24 bits, LSB first, Repeat, Gap=9100us, Duration=56300us
+
+Space of 9100 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9100
+ +3950,-4000
+ + 500,-2000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 450,-2050 + 450,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 450,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 2 / 53: USB
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: USB | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xBF040F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0xBF040F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-1050 + 450,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-1050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 450,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+
+--------------------------------
+BUTTON: USB | FRAME: 2
+Protocol=PulseDistance, Raw-Data=0xBF040F, 24 bits, LSB first, Repeat, Gap=9050us, Duration=56300us
+
+Space of 9050 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9050
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 450,-1050 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 3 / 53: TV
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: TV | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xA305CF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0xA305CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 450,-2000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-1050
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 450
+Duration=56300us
+
+--------------------------------
+
+--------------------------------
+BUTTON: TV | FRAME: 2
+Protocol=PulseDistance, Raw-Data=0xA305CF, 24 bits, LSB first, Repeat, Gap=9050us, Duration=56250us
+
+Space of 9050 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9050
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 450,-1050 + 450,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 4 / 53: 1
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 1 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xD302CF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xD302CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 450,-1050
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 450,-2000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 5 / 53: 2
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 2 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xB304CF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xB304CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-1050
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 450,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+
+--------------------------------
+BUTTON: 2 | FRAME: 2
+Protocol=PulseDistance, Raw-Data=0xB304CF, 24 bits, LSB first, Repeat, Gap=9100us, Duration=56250us
+
+Space of 9100 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9100
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 450,-1050 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 450,-1050
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 6 / 53: 3
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 3 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x330CCF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x330CCF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 450,-1000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 7 / 53: 4
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 4 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xD302CF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xD302CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-1950 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1950 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 8 / 53: 5
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 5 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x530ACF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x530ACF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1950
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,- 950
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1950 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 9 / 53: 6
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 6 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x9306CF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x9306CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1950 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,- 950 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,- 950 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 10 / 53: 7
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 7 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x130ECF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x130ECF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-1950 + 550,-1950 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,- 950 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,- 950
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 450,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 11 / 53: 8
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 8 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xE301CF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0xE301CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 450,-1050 + 450,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 450,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 12 / 53: 9
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 9 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x6309CF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x6309CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-2000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1950 + 500,-2000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 13 / 53: SOURCE
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: SOURCE | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x3A0C5F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x3A0C5F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1950 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 14 / 53: 0
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: 0 | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xF300CF, 24 bits, LSB first, Gap=3276750us, Duration=56200us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3900, 4000, 500, 2000, 500, 1000, 0xF300CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3900,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500
+Duration=56200us
+
+--------------------------------
+n
+
+================================
+BUTTON 15 / 53: YOUTUBE
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: YOUTUBE | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xB8047F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xB8047F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1950 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-2000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 16 / 53: VOL_UP
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: VOL_UP | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xB0F4F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xB0F4F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,- 950 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 17 / 53: MUTE
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: MUTE | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x30FCF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x30FCF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 450,-1050 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 18 / 53: CH_UP
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: CH_UP | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x4B0B4F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x4B0B4F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 450,-2000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 450,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 19 / 53: VOL_DOWN
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: VOL_DOWN | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x8B074F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x8B074F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 450,-1050 + 450,-2000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 20 / 53: INFO
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: INFO | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xC303CF, 24 bits, LSB first, Gap=3139800us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xC303CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3139800
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-1950 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-1950 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 21 / 53: CH_DOWN
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: CH_DOWN | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xCB034F, 24 bits, LSB first, Gap=3174650us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xCB034F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3174650
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 450,-1000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 22 / 53: APP
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: APP | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x9406BF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x9406BF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 450,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 450,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 23 / 53: HOME
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: HOME | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xC303CF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xC303CF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-2000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-1050 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+r
+RECAPTURING BUTTON
+
+================================
+BUTTON 23 / 53: HOME
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: HOME | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xEF010F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xEF010F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-1950 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,- 950
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 24 / 53: EYESAFE
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: EYESAFE | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x7F080F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x7F080F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 450,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 25 / 53: SETTINGS
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: SETTINGS | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xC0F3F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xC0F3F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 26 / 53: UP
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: UP | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x6509AF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x6509AF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 450,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 450,-2000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 450,-2000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 27 / 53: LEFT
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: LEFT | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x9506AF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x9506AF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 450,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 450,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 28 / 53: OK
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: OK | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xD002FF, 24 bits, LSB first, Gap=2961950us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xD002FF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -2961950
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-1950 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-1000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 450,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 29 / 53: RIGHT
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: RIGHT | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x150EAF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x150EAF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1950 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 450,-1050
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 30 / 53: BACK
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: BACK | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x1B0E4F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x1B0E4F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 31 / 53: DOWN
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: DOWN | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xE501AF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xE501AF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-1950 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 450,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 32 / 53: EXIT
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: EXIT | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x9F060F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x9F060F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-1950 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 450
+Duration=56250us
+
+--------------------------------
+
+--------------------------------
+BUTTON: EXIT | FRAME: 2
+Protocol=PulseDistance, Raw-Data=0x9F060F, 24 bits, LSB first, Repeat, Gap=9050us, Duration=56250us
+
+Space of 9050 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9050
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,- 950
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1950 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 33 / 53: ZOOM_MINUS
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: ZOOM_MINUS | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x8007FF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x8007FF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1950 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-1050
+ + 450,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1950
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 34 / 53: ZOOM_PLUS
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: ZOOM_PLUS | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x86079F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x86079F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 450,-2000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 450,-1050 + 450,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 35 / 53: HISTORY
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: HISTORY | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x8C073F, 24 bits, LSB first, Gap=3184450us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x8C073F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3184450
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 36 / 53: SLEEP
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: SLEEP | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x1F0E0F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x1F0E0F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1950 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 37 / 53: PRE_CH
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: PRE_CH | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x8407BF, 24 bits, LSB first, Gap=3191800us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x8407BF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3191800
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1950
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,- 950 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 38 / 53: FAV
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: FAV | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x5F0A0F, 24 bits, LSB first, Gap=3216500us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x5F0A0F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3216500
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,- 950 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-1950
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1950 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 39 / 53: LIST
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: LIST | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x79086F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x79086F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1950 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,- 950 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 40 / 53: RED
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: RED | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xFF000F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xFF000F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-1000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+
+--------------------------------
+BUTTON: RED | FRAME: 2
+Protocol=PulseDistance, Raw-Data=0xFF000F, 24 bits, LSB first, Repeat, Gap=9050us, Duration=56250us
+
+Space of 9050 us between two detected transmission is smaller than the minimal gap of 15000 us known for implemented protocols like NEC, Sony, RC5 etc..
+But it can be OK for some yet unsupported protocols, and especially for repeats.
+If you get unexpected results, try to increase the RECORD_GAP_MICROS in IRremote.h.
+
+RAW TIMINGS:
+rawIRTimings[52]:
+ -9050
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-1950 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1950 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 41 / 53: GREEN
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: GREEN | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xE8017F, 24 bits, LSB first, Gap=3127450us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xE8017F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3127450
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 42 / 53: YELLOW
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: YELLOW | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xD8027F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xD8027F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 450,-1050 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-1950
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 43 / 53: BLUE
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: BLUE | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xE401BF, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0xE401BF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-2000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-1000 + 450,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 450,-1000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 44 / 53: MENU
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: MENU | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x460B9F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x460B9F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-2000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1950 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 45 / 53: P_EFFECT
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: P_EFFECT | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xB7048F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xB7048F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 450,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,- 950
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 500,-1950 + 500,-1000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 46 / 53: S_EFFECT
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: S_EFFECT | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xA505AF, 24 bits, LSB first, Gap=3079350us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0xA505AF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3079350
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 450,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,-1950 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 450,-2000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 47 / 53: PREVIOUS
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: PREVIOUS | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xA205DF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0xA205DF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 450,-2000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-2000 + 450,-1000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 500,-2000
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 48 / 53: PLAY
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: PLAY | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x570A8F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x570A8F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 450,-2000 + 500,-1000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-1950 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-1950 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 49 / 53: PAUSE
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: PAUSE | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x67098F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4050, 500, 2000, 500, 1000, 0x67098F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4050
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-1000 + 500,- 950 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-1950 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 50 / 53: NEXT
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: NEXT | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x350CAF, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x350CAF, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-2000 + 500,-1000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 450,-1000 + 500,-1000
+ + 500,-2000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500,-2000 + 450,-2000 + 500,-1000 + 500,-1000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 51 / 53: REWIND
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: REWIND | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x470B8F, 24 bits, LSB first, Gap=3276750us, Duration=56300us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x470B8F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1950
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 500,-2000 + 500,-1000 + 450,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-1950 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-2000 + 500,-1000
+ + 500
+Duration=56300us
+
+--------------------------------
+n
+
+================================
+BUTTON 52 / 53: STOP
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: STOP | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0x70F8F, 24 bits, LSB first, Gap=3276750us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0x70F8F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3276750
+ +3950,-4000
+ + 500,-2000 + 500,-2000 + 450,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-2000
+ + 500,-2000 + 450,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1000
+ + 450,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 450,-1050
+ + 450
+Duration=56250us
+
+--------------------------------
+n
+
+================================
+BUTTON 53 / 53: FAST_FORWARD
+Press this remote button twice
+Enter N for next button
+Enter R to recapture
+================================
+
+--------------------------------
+BUTTON: FAST_FORWARD | FRAME: 1
+Protocol=PulseDistance, Raw-Data=0xC7038F, 24 bits, LSB first, Gap=3198300us, Duration=56250us
+Send on a 32 bit platform with: IrSender.sendPulseDistanceWidth(38, 3950, 4000, 500, 2000, 500, 1000, 0xC7038F, 24, PROTOCOL_IS_LSB_FIRST, <RepeatPeriodMillis>, <numberOfRepeats>);
+RAW TIMINGS:
+rawIRTimings[52]:
+ -3198300
+ +3950,-4000
+ + 500,-1950 + 500,-2000 + 500,-2000 + 500,-2000
+ + 500,-1000 + 500,-1000 + 500,-1000 + 500,-1950
+ + 500,-2000 + 500,-2000 + 500,-1000 + 500,-1000
+ + 500,-1000 + 500,-1000 + 500,- 950 + 500,-1000
+ + 500,-2000 + 500,-2000 + 500,-2000 + 500,-1000
+ + 500,-1000 + 450,-1000 + 500,-2000 + 500,-2000
+ + 500
+Duration=56250us
+
+--------------------------------
+n
+
+ALL 53 BUTTONS COMPLETED
+Save the complete serial log
